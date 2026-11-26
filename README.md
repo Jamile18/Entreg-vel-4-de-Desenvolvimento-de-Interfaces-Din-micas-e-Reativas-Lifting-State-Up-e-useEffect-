@@ -1,1 +1,1 @@
-# Entreg-vel-4-de-Desenvolvimento-de-Interfaces-Din-micas-e-Reativas-Lifting-State-Up-e-useEffect-
+<img width="1352" height="638" alt="printentreagavel" src="https://github.com/user-attachments/assets/e5bb8468-2d47-4985-a8e4-659a8d62d541" />
